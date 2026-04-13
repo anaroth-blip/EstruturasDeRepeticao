@@ -1,0 +1,14 @@
+modules = ["php-8.2"]
+[agent]
+expertMode = true
+
+[workflows]
+
+[[workflows.workflow]]
+name = "Executar"
+mode = "sequential"
+author = 54533617
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "php index.php"
